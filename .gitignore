@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# C++ / CMake
+cpp/build/
+*.pyd
+*.dll
+*.dylib
+*.exe
+*.obj
+CMakeCache.txt
+CMakeFiles/
+
+# Generated gRPC files (ensure reproducible builds by regenerating)
+server/turbo_serve/schemas/*_pb2.py
+server/turbo_serve/schemas/*_pb2_grpc.py
+
+# Generated Extension in Source Tree
+server/turbo_serve/cuda_graphs/*.pyd
+server/turbo_serve/cuda_graphs/*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp

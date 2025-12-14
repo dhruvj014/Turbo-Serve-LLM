@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package llm;
+
+service LLMService {
+  // Streams tokens back to the client as they are generated
+  rpc GenerateStream (GenerateRequest) returns (stream TokenChunk) {}
+}
+
+message GenerateRequest {
+  string model_name = 1;
+  string prompt = 2;
+  int32 max_tokens = 3;
+  float temperature = 4;
+  string request_id = 5;
+}
+
+message TokenChunk {
+  string request_id = 1;
+  string token = 2;
+  bool is_final = 3;
+}

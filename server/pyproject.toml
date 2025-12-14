@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turbo_serve"
+version = "0.1.0"
+authors = [
+  { name="System Engineer", email="engineer@turboserve.ai" },
+]
+description = "High-performance LLM Inference Server"
+requires-python = ">=3.11"
+dependencies = [
+    "grpcio",
+    "grpcio-tools",
+    "numpy",
+    "prometheus-client",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["server/turbo_serve/tests"]
+pythonpath = ["server"]
